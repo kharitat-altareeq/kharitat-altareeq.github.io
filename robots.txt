@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://faydinformation.github.io/sitemap.xml
+Sitemap: https://kharitat-altareeq.github.io/sitemap.xml
